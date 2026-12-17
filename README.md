@@ -9,8 +9,8 @@ Mobile time clock, REST API and admin dashboard, all in TypeScript.
 | `mobile/` | Expo SDK 58, React Native, Expo Router |
 
 ## Videos
-- Walkthrough (4-5 min): ADD LINK
-- Strength Showcase (2-3 min): ADD LINK
+- [Walkthrough (4-5 min)](https://drive.google.com/file/d/1pObp2ybRfDI_nb1GbBRTxCkwCxla7M6h/view?usp=sharing)
+- [Strength Showcase (2-3 min)](https://drive.google.com/file/d/1Zm51Uh7rabkSsIQOCW7j2svKVjiB6HZE/view?usp=sharing)
 
 ## Test accounts (created by `npm run seed`)
 | Role | Email | Password |
