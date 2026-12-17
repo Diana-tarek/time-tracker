@@ -1,0 +1,29 @@
+@import 'tailwindcss';
+
+/* semantic colours: dark mode only swaps these variables */
+@theme {
+  --color-bg: #f5f6fa;
+  --color-card: #ffffff;
+  --color-line: #e4e7ee;
+  --color-ink: #141a2a;
+  --color-muted: #667085;
+  --color-brand: #4f46e5;
+}
+:root.dark {
+  --color-bg: #0e1220;
+  --color-card: #171c2e;
+  --color-line: #2a3147;
+  --color-ink: #eef0f7;
+  --color-muted: #98a1b8;
+  --color-brand: #7c75ff;
+  color-scheme: dark;
+}
+body { @apply bg-bg text-ink antialiased; }
+
+@layer components {
+  .card { @apply rounded-2xl border border-line bg-card p-5 shadow-sm; }
+  .input { @apply w-full rounded-lg border border-line bg-card px-3 py-2 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/30; }
+  .btn { @apply inline-flex cursor-pointer items-center justify-center rounded-lg bg-brand px-4 py-2 text-sm font-semibold text-white transition hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-ghost { @apply inline-flex cursor-pointer items-center justify-center rounded-lg border border-line px-3 py-1.5 text-sm font-medium hover:bg-bg disabled:cursor-not-allowed disabled:opacity-40; }
+  .label { @apply mb-1 block text-xs font-medium text-muted; }
+}
